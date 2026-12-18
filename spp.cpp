@@ -8,7 +8,7 @@ int main()
 
     unsigned int result = n;
 
-    for (unsigned int i = 31; i > 1; i--)
+    for (unsigned int i = 32; i > 1; i--)
     {
         
         unsigned int left   = (n >> i) & 1;
@@ -22,6 +22,6 @@ int main()
     }
 
     cout << result << endl;
-    cout << "зачем тут эта строчка" << endl;
+    cout << "hello" << endl;
     return 0;
 }
