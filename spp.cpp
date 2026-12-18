@@ -22,6 +22,6 @@ int main()
     }
 
     cout << result << endl;
-    cout << "hello" << endl;
+    cout << "зачем тут эта строчка" << endl;
     return 0;
 }
